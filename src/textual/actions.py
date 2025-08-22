@@ -56,4 +56,4 @@ def parse(action: str) -> ActionParseResult:
 
     namespace, _, action_name = action_name.rpartition(".")
 
-    return namespace, action_name, action_args
+    return namespace, action_name, action_args, wtf
